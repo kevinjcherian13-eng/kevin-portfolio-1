@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kevin J Cherian | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- 🔐 LOGIN PAGE -->
+<div id="loginPage" class="login-page fade-in">
+  <h2>Login Required</h2>
+  <p>Login using Gmail & Phone</p>
+
+  <form onsubmit="loginUser(); return false;">
+    <input type="email" id="email" placeholder="Gmail address" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <input type="tel" id="phone" placeholder="Phone number" required>
+    <button type="submit">Login</button>
+  </form>
+
+  <p id="loginMsg"></p>
+</div>
+
+<!-- 🌐 MAIN WEBSITE -->
+<div id="mainSite" style="display:none;">
+
+<nav class="slide-down">
+  <h2 class="logo">Kevin<span>.</span></h2>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</nav>
+
+<section id="hero" class="hero fade-in">
+  <h1>Hi, I'm <span>Kevin J Cherian</span></h1>
+  <p>15-year-old Student • Tech Enthusiast</p>
+</section>
+
+<section id="about" class="section slide-up">
+  <h2>About Me</h2>
+
+  <div class="about-container">
+    <img src="kevin.jpg" alt="Kevin J Cherian">
+    <div>
+      <p>
+        I am Kevin J Cherian, a 15-year-old student passionate about
+        technology, web development, and learning how systems work.
+      </p>
+      <p>
+        I enjoy building websites, testing games, and continuously
+        improving my technical skills.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="section dark fade-in">
+  <h2>My Learning Journey</h2>
+  <p>
+    My interest started with curiosity about games and websites.
+    Over time, I began learning HTML, CSS, and Python.
+  </p>
+</section>
+
+<section id="work" class="section slide-up">
+  <h2>What I Do</h2>
+
+  <div class="projects">
+    <div class="card hover-rise">
+      <h3>Web Development</h3>
+      <p>Responsive and clean websites</p>
+    </div>
+    <div class="card hover-rise">
+      <h3>Game Testing</h3>
+      <p>Bug detection & performance testing</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section dark fade-in">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Python</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>Game Testing</span>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Kevin J Cherian</p>
+  <div class="social">
+    <a href="https://instagram.com/i.kevinjc" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://instagram.com/ft.symmm" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+</footer>
+
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
